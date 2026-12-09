@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:46:01",
+ "updated": "2026-12-09T16:43:57",
  "events": {
   "248952": {
    "id": "248952",
@@ -361,9 +361,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267913",
    "soldOut": false,
    "presentationCode": "267913",
-   "availabilityRatio": 0.0312,
+   "availabilityRatio": 0.026,
    "capacity": 385,
-   "freeSeats": 12
+   "freeSeats": 10
   },
   "267914": {
    "id": "267914",
@@ -491,9 +491,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267926",
    "soldOut": false,
    "presentationCode": "267926",
-   "availabilityRatio": 0.0494,
+   "availabilityRatio": 0.0468,
    "capacity": 385,
-   "freeSeats": 19
+   "freeSeats": 18
   },
   "267928": {
    "id": "267928",
@@ -829,9 +829,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291595",
    "soldOut": false,
    "presentationCode": "291595",
-   "availabilityRatio": 0.1974,
+   "availabilityRatio": 0.1922,
    "capacity": 385,
-   "freeSeats": 76
+   "freeSeats": 74
   },
   "291596": {
    "id": "291596",
@@ -1029,7 +1029,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299175",
    "soldOut": false,
    "presentationCode": "299175",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9792
   },
   "299176": {
    "id": "299176",
@@ -1101,7 +1101,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299178",
    "soldOut": false,
    "presentationCode": "299178",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9896
   },
   "299179": {
    "id": "299179",
@@ -1125,7 +1125,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299179",
    "soldOut": false,
    "presentationCode": "299179",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9636
   },
   "299180": {
    "id": "299180",
@@ -1149,7 +1149,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299180",
    "soldOut": false,
    "presentationCode": "299180",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9896
   },
   "299181": {
    "id": "299181",
@@ -1197,7 +1197,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299182",
    "soldOut": false,
    "presentationCode": "299182",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9948
   },
   "299183": {
    "id": "299183",
@@ -1221,7 +1221,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299183",
    "soldOut": false,
    "presentationCode": "299183",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9948
   },
   "299184": {
    "id": "299184",
@@ -1245,7 +1245,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299184",
    "soldOut": false,
    "presentationCode": "299184",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9792
   },
   "299185": {
    "id": "299185",
@@ -1365,7 +1365,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299195",
    "soldOut": false,
    "presentationCode": "299195",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9792
   },
   "299198": {
    "id": "299198",
@@ -1437,7 +1437,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299190",
    "soldOut": false,
    "presentationCode": "299190",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9948
   },
   "299193": {
    "id": "299193",
@@ -1461,7 +1461,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299193",
    "soldOut": false,
    "presentationCode": "299193",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9922
   },
   "299196": {
    "id": "299196",
@@ -1485,7 +1485,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299196",
    "soldOut": false,
    "presentationCode": "299196",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9506
   },
   "299199": {
    "id": "299199",
@@ -1557,7 +1557,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299191",
    "soldOut": false,
    "presentationCode": "299191",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9948
   },
   "299194": {
    "id": "299194",
@@ -1605,7 +1605,7 @@
    "booking": "https://tickets.cinemacity.cz/order/299197",
    "soldOut": false,
    "presentationCode": "299197",
-   "availabilityRatio": 1.0
+   "availabilityRatio": 0.9792
   },
   "299200": {
    "id": "299200",
