@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:49:08",
+ "updated": "2026-12-12T17:10:01",
  "events": {
   "248952": {
    "id": "248952",
@@ -231,9 +231,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267906",
    "soldOut": false,
    "presentationCode": "267906",
-   "availabilityRatio": 0.0494,
+   "availabilityRatio": 0.0416,
    "capacity": 385,
-   "freeSeats": 19
+   "freeSeats": 16
   },
   "267908": {
    "id": "267908",
@@ -413,9 +413,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267915",
    "soldOut": false,
    "presentationCode": "267915",
-   "availabilityRatio": 0.0416,
+   "availabilityRatio": 0.039,
    "capacity": 385,
-   "freeSeats": 16
+   "freeSeats": 15
   },
   "267916": {
    "id": "267916",
@@ -621,9 +621,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291587",
    "soldOut": false,
    "presentationCode": "291587",
-   "availabilityRatio": 0.1065,
+   "availabilityRatio": 0.1039,
    "capacity": 385,
-   "freeSeats": 41
+   "freeSeats": 40
   },
   "291588": {
    "id": "291588",
@@ -933,9 +933,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299171",
    "soldOut": false,
    "presentationCode": "299171",
-   "availabilityRatio": 0.5792,
+   "availabilityRatio": 0.5714,
    "capacity": 385,
-   "freeSeats": 223
+   "freeSeats": 220
   },
   "299172": {
    "id": "299172",
@@ -1011,9 +1011,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299174",
    "soldOut": false,
    "presentationCode": "299174",
-   "availabilityRatio": 0.5195,
+   "availabilityRatio": 0.5117,
    "capacity": 385,
-   "freeSeats": 200
+   "freeSeats": 197
   },
   "299175": {
    "id": "299175",
@@ -1219,9 +1219,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299182",
    "soldOut": false,
    "presentationCode": "299182",
-   "availabilityRatio": 0.4545,
+   "availabilityRatio": 0.4494,
    "capacity": 385,
-   "freeSeats": 175
+   "freeSeats": 173
   },
   "299183": {
    "id": "299183",
@@ -1245,9 +1245,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299183",
    "soldOut": false,
    "presentationCode": "299183",
-   "availabilityRatio": 0.4156,
+   "availabilityRatio": 0.413,
    "capacity": 385,
-   "freeSeats": 160
+   "freeSeats": 159
   },
   "299184": {
    "id": "299184",
@@ -1297,9 +1297,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299185",
    "soldOut": false,
    "presentationCode": "299185",
-   "availabilityRatio": 0.6468,
+   "availabilityRatio": 0.6416,
    "capacity": 385,
-   "freeSeats": 249
+   "freeSeats": 247
   },
   "299186": {
    "id": "299186",
@@ -1323,9 +1323,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299186",
    "soldOut": false,
    "presentationCode": "299186",
-   "availabilityRatio": 0.5974,
+   "availabilityRatio": 0.5922,
    "capacity": 385,
-   "freeSeats": 230
+   "freeSeats": 228
   },
   "299189": {
    "id": "299189",
@@ -1349,9 +1349,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299189",
    "soldOut": false,
    "presentationCode": "299189",
-   "availabilityRatio": 0.5143,
+   "availabilityRatio": 0.5091,
    "capacity": 385,
-   "freeSeats": 198
+   "freeSeats": 196
   },
   "299192": {
    "id": "299192",
@@ -1375,9 +1375,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299192",
    "soldOut": false,
    "presentationCode": "299192",
-   "availabilityRatio": 0.4234,
+   "availabilityRatio": 0.4156,
    "capacity": 385,
-   "freeSeats": 163
+   "freeSeats": 160
   },
   "299195": {
    "id": "299195",
@@ -1401,9 +1401,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299195",
    "soldOut": false,
    "presentationCode": "299195",
-   "availabilityRatio": 0.3714,
+   "availabilityRatio": 0.3584,
    "capacity": 385,
-   "freeSeats": 143
+   "freeSeats": 138
   },
   "299198": {
    "id": "299198",
@@ -1453,9 +1453,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299187",
    "soldOut": false,
    "presentationCode": "299187",
-   "availabilityRatio": 0.626,
+   "availabilityRatio": 0.6234,
    "capacity": 385,
-   "freeSeats": 241
+   "freeSeats": 240
   },
   "299190": {
    "id": "299190",
