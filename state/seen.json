@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:58:57",
+ "updated": "2026-12-12T09:51:56",
  "events": {
   "248952": {
    "id": "248952",
@@ -673,9 +673,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291589",
    "soldOut": false,
    "presentationCode": "291589",
-   "availabilityRatio": 0.2442,
+   "availabilityRatio": 0.239,
    "capacity": 385,
-   "freeSeats": 94
+   "freeSeats": 92
   },
   "291590": {
    "id": "291590",
@@ -1219,9 +1219,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299182",
    "soldOut": false,
    "presentationCode": "299182",
-   "availabilityRatio": 0.4753,
+   "availabilityRatio": 0.4649,
    "capacity": 385,
-   "freeSeats": 183
+   "freeSeats": 179
   },
   "299183": {
    "id": "299183",
@@ -1323,9 +1323,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299186",
    "soldOut": false,
    "presentationCode": "299186",
-   "availabilityRatio": 0.6156,
+   "availabilityRatio": 0.6078,
    "capacity": 385,
-   "freeSeats": 237
+   "freeSeats": 234
   },
   "299189": {
    "id": "299189",
@@ -1505,9 +1505,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299193",
    "soldOut": false,
    "presentationCode": "299193",
-   "availabilityRatio": 0.4675,
+   "availabilityRatio": 0.4623,
    "capacity": 385,
-   "freeSeats": 180
+   "freeSeats": 178
   },
   "299196": {
    "id": "299196",
@@ -1583,9 +1583,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299188",
    "soldOut": false,
    "presentationCode": "299188",
-   "availabilityRatio": 0.626,
+   "availabilityRatio": 0.6234,
    "capacity": 385,
-   "freeSeats": 241
+   "freeSeats": 240
   },
   "299191": {
    "id": "299191",
@@ -1661,9 +1661,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299197",
    "soldOut": false,
    "presentationCode": "299197",
-   "availabilityRatio": 0.3948,
+   "availabilityRatio": 0.3792,
    "capacity": 385,
-   "freeSeats": 152
+   "freeSeats": 146
   },
   "299200": {
    "id": "299200",
@@ -1687,9 +1687,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299200",
    "soldOut": false,
    "presentationCode": "299200",
-   "availabilityRatio": 0.5948,
+   "availabilityRatio": 0.5896,
    "capacity": 385,
-   "freeSeats": 229
+   "freeSeats": 227
   }
  }
 }
