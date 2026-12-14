@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:40:51",
+ "updated": "2026-12-14T10:14:11",
  "events": {
   "248952": {
    "id": "248952",
@@ -101,9 +101,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267892",
    "soldOut": false,
    "presentationCode": "267892",
-   "availabilityRatio": 0.0338,
+   "availabilityRatio": 0.0312,
    "capacity": 385,
-   "freeSeats": 13
+   "freeSeats": 12
   },
   "267900": {
    "id": "267900",
@@ -127,9 +127,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267900",
    "soldOut": false,
    "presentationCode": "267900",
-   "availabilityRatio": 0.026,
+   "availabilityRatio": 0.0286,
    "capacity": 385,
-   "freeSeats": 10
+   "freeSeats": 11
   },
   "267902": {
    "id": "267902",
@@ -179,9 +179,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267904",
    "soldOut": false,
    "presentationCode": "267904",
-   "availabilityRatio": 0.0234,
+   "availabilityRatio": 0.0312,
    "capacity": 385,
-   "freeSeats": 9
+   "freeSeats": 12
   },
   "267905": {
    "id": "267905",
@@ -413,9 +413,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267915",
    "soldOut": false,
    "presentationCode": "267915",
-   "availabilityRatio": 0.039,
+   "availabilityRatio": 0.0468,
    "capacity": 385,
-   "freeSeats": 15
+   "freeSeats": 18
   },
   "267916": {
    "id": "267916",
@@ -543,9 +543,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291584",
    "soldOut": false,
    "presentationCode": "291584",
-   "availabilityRatio": 0.2208,
+   "availabilityRatio": 0.2156,
    "capacity": 385,
-   "freeSeats": 85
+   "freeSeats": 83
   },
   "291585": {
    "id": "291585",
@@ -751,9 +751,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291592",
    "soldOut": false,
    "presentationCode": "291592",
-   "availabilityRatio": 0.1195,
+   "availabilityRatio": 0.1091,
    "capacity": 385,
-   "freeSeats": 46
+   "freeSeats": 42
   },
   "291593": {
    "id": "291593",
@@ -803,9 +803,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291594",
    "soldOut": false,
    "presentationCode": "291594",
-   "availabilityRatio": 0.213,
+   "availabilityRatio": 0.2078,
    "capacity": 385,
-   "freeSeats": 82
+   "freeSeats": 80
   },
   "291595": {
    "id": "291595",
@@ -855,9 +855,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291596",
    "soldOut": false,
    "presentationCode": "291596",
-   "availabilityRatio": 0.1896,
+   "availabilityRatio": 0.187,
    "capacity": 385,
-   "freeSeats": 73
+   "freeSeats": 72
   },
   "291597": {
    "id": "291597",
@@ -881,9 +881,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291597",
    "soldOut": false,
    "presentationCode": "291597",
-   "availabilityRatio": 0.1584,
+   "availabilityRatio": 0.1558,
    "capacity": 385,
-   "freeSeats": 61
+   "freeSeats": 60
   },
   "291598": {
    "id": "291598",
@@ -933,9 +933,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299171",
    "soldOut": false,
    "presentationCode": "299171",
-   "availabilityRatio": 0.5273,
+   "availabilityRatio": 0.5221,
    "capacity": 385,
-   "freeSeats": 203
+   "freeSeats": 201
   },
   "299172": {
    "id": "299172",
@@ -1037,9 +1037,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299175",
    "soldOut": false,
    "presentationCode": "299175",
-   "availabilityRatio": 0.5065,
+   "availabilityRatio": 0.4961,
    "capacity": 385,
-   "freeSeats": 195
+   "freeSeats": 191
   },
   "299176": {
    "id": "299176",
@@ -1063,9 +1063,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299176",
    "soldOut": false,
    "presentationCode": "299176",
-   "availabilityRatio": 0.574,
+   "availabilityRatio": 0.5662,
    "capacity": 385,
-   "freeSeats": 221
+   "freeSeats": 218
   },
   "299177": {
    "id": "299177",
@@ -1089,9 +1089,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299177",
    "soldOut": false,
    "presentationCode": "299177",
-   "availabilityRatio": 0.4831,
+   "availabilityRatio": 0.4779,
    "capacity": 385,
-   "freeSeats": 186
+   "freeSeats": 184
   },
   "299178": {
    "id": "299178",
@@ -1115,9 +1115,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299178",
    "soldOut": false,
    "presentationCode": "299178",
-   "availabilityRatio": 0.4364,
+   "availabilityRatio": 0.4312,
    "capacity": 385,
-   "freeSeats": 168
+   "freeSeats": 166
   },
   "299179": {
    "id": "299179",
@@ -1141,9 +1141,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299179",
    "soldOut": false,
    "presentationCode": "299179",
-   "availabilityRatio": 0.4571,
+   "availabilityRatio": 0.4519,
    "capacity": 385,
-   "freeSeats": 176
+   "freeSeats": 174
   },
   "299180": {
    "id": "299180",
@@ -1219,9 +1219,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299182",
    "soldOut": false,
    "presentationCode": "299182",
-   "availabilityRatio": 0.3948,
+   "availabilityRatio": 0.3844,
    "capacity": 385,
-   "freeSeats": 152
+   "freeSeats": 148
   },
   "299183": {
    "id": "299183",
@@ -1375,9 +1375,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299192",
    "soldOut": false,
    "presentationCode": "299192",
-   "availabilityRatio": 0.3974,
+   "availabilityRatio": 0.3922,
    "capacity": 385,
-   "freeSeats": 153
+   "freeSeats": 151
   },
   "299195": {
    "id": "299195",
@@ -1427,9 +1427,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299198",
    "soldOut": false,
    "presentationCode": "299198",
-   "availabilityRatio": 0.5688,
+   "availabilityRatio": 0.5636,
    "capacity": 385,
-   "freeSeats": 219
+   "freeSeats": 217
   },
   "299187": {
    "id": "299187",
@@ -1453,9 +1453,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299187",
    "soldOut": false,
    "presentationCode": "299187",
-   "availabilityRatio": 0.5558,
+   "availabilityRatio": 0.5377,
    "capacity": 385,
-   "freeSeats": 214
+   "freeSeats": 207
   },
   "299190": {
    "id": "299190",
@@ -1479,9 +1479,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299190",
    "soldOut": false,
    "presentationCode": "299190",
-   "availabilityRatio": 0.4623,
+   "availabilityRatio": 0.4545,
    "capacity": 385,
-   "freeSeats": 178
+   "freeSeats": 175
   },
   "299193": {
    "id": "299193",
@@ -1505,9 +1505,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299193",
    "soldOut": false,
    "presentationCode": "299193",
-   "availabilityRatio": 0.4052,
+   "availabilityRatio": 0.4026,
    "capacity": 385,
-   "freeSeats": 156
+   "freeSeats": 155
   },
   "299196": {
    "id": "299196",
@@ -1557,9 +1557,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299199",
    "soldOut": false,
    "presentationCode": "299199",
-   "availabilityRatio": 0.5221,
+   "availabilityRatio": 0.5169,
    "capacity": 385,
-   "freeSeats": 201
+   "freeSeats": 199
   },
   "299188": {
    "id": "299188",
@@ -1583,9 +1583,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299188",
    "soldOut": false,
    "presentationCode": "299188",
-   "availabilityRatio": 0.5455,
+   "availabilityRatio": 0.5403,
    "capacity": 385,
-   "freeSeats": 210
+   "freeSeats": 208
   },
   "299191": {
    "id": "299191",
@@ -1661,9 +1661,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299197",
    "soldOut": false,
    "presentationCode": "299197",
-   "availabilityRatio": 0.3351,
+   "availabilityRatio": 0.3299,
    "capacity": 385,
-   "freeSeats": 129
+   "freeSeats": 127
   },
   "299200": {
    "id": "299200",
@@ -1687,9 +1687,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299200",
    "soldOut": false,
    "presentationCode": "299200",
-   "availabilityRatio": 0.5195,
+   "availabilityRatio": 0.5169,
    "capacity": 385,
-   "freeSeats": 200
+   "freeSeats": 199
   }
  }
 }
