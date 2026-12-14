@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:17:40",
+ "updated": "2026-12-14T16:34:16",
  "events": {
   "248952": {
    "id": "248952",
@@ -23,9 +23,9 @@
    "booking": "https://tickets.cinemacity.cz/order/248952",
    "soldOut": false,
    "presentationCode": "248952",
-   "availabilityRatio": 0.026,
+   "availabilityRatio": 0.0364,
    "capacity": 385,
-   "freeSeats": 10
+   "freeSeats": 14
   },
   "248958": {
    "id": "248958",
@@ -49,9 +49,9 @@
    "booking": "https://tickets.cinemacity.cz/order/248958",
    "soldOut": false,
    "presentationCode": "248958",
-   "availabilityRatio": 0.0182,
+   "availabilityRatio": 0.0208,
    "capacity": 385,
-   "freeSeats": 7
+   "freeSeats": 8
   },
   "249034": {
    "id": "249034",
@@ -101,9 +101,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267892",
    "soldOut": false,
    "presentationCode": "267892",
-   "availabilityRatio": 0.0312,
+   "availabilityRatio": 0.0364,
    "capacity": 385,
-   "freeSeats": 12
+   "freeSeats": 14
   },
   "267900": {
    "id": "267900",
@@ -131,6 +131,30 @@
    "capacity": 385,
    "freeSeats": 10
   },
+  "299505": {
+   "id": "299505",
+   "film": "Duna: část třetí",
+   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+   "cinema": "Praha Flora, OC FLORA",
+   "cinemaId": "1052",
+   "datetime": "2026-12-17T10:40:00",
+   "auditorium": "IMAX VOLVO",
+   "attrs": [
+    "12-plus",
+    "2d",
+    "70-mm",
+    "action",
+    "adventure",
+    "drama",
+    "first-subbed-lang-cs",
+    "sci-fi",
+    "subbed"
+   ],
+   "booking": "https://tickets.cinemacity.cz/order/299505",
+   "soldOut": false,
+   "presentationCode": "299505",
+   "availabilityRatio": 1.0
+  },
   "267902": {
    "id": "267902",
    "film": "Duna: část třetí",
@@ -153,9 +177,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267902",
    "soldOut": false,
    "presentationCode": "267902",
-   "availabilityRatio": 0.0442,
+   "availabilityRatio": 0.0468,
    "capacity": 385,
-   "freeSeats": 17
+   "freeSeats": 18
   },
   "267904": {
    "id": "267904",
@@ -208,6 +232,30 @@
    "availabilityRatio": 0.0208,
    "capacity": 385,
    "freeSeats": 8
+  },
+  "299506": {
+   "id": "299506",
+   "film": "Duna: část třetí",
+   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+   "cinema": "Praha Flora, OC FLORA",
+   "cinemaId": "1052",
+   "datetime": "2026-12-18T00:01:00",
+   "auditorium": "IMAX VOLVO",
+   "attrs": [
+    "12-plus",
+    "2d",
+    "70-mm",
+    "action",
+    "adventure",
+    "drama",
+    "first-subbed-lang-cs",
+    "sci-fi",
+    "subbed"
+   ],
+   "booking": "https://tickets.cinemacity.cz/order/299506",
+   "soldOut": false,
+   "presentationCode": "299506",
+   "availabilityRatio": 1.0
   },
   "267906": {
    "id": "267906",
@@ -283,9 +331,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267909",
    "soldOut": false,
    "presentationCode": "267909",
-   "availabilityRatio": 0.0338,
+   "availabilityRatio": 0.0364,
    "capacity": 385,
-   "freeSeats": 13
+   "freeSeats": 14
   },
   "267910": {
    "id": "267910",
@@ -309,9 +357,33 @@
    "booking": "https://tickets.cinemacity.cz/order/267910",
    "soldOut": false,
    "presentationCode": "267910",
-   "availabilityRatio": 0.0312,
+   "availabilityRatio": 0.026,
    "capacity": 385,
-   "freeSeats": 12
+   "freeSeats": 10
+  },
+  "299507": {
+   "id": "299507",
+   "film": "Duna: část třetí",
+   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+   "cinema": "Praha Flora, OC FLORA",
+   "cinemaId": "1052",
+   "datetime": "2026-12-19T00:01:00",
+   "auditorium": "IMAX VOLVO",
+   "attrs": [
+    "12-plus",
+    "2d",
+    "70-mm",
+    "action",
+    "adventure",
+    "drama",
+    "first-subbed-lang-cs",
+    "sci-fi",
+    "subbed"
+   ],
+   "booking": "https://tickets.cinemacity.cz/order/299507",
+   "soldOut": false,
+   "presentationCode": "299507",
+   "availabilityRatio": 1.0
   },
   "267911": {
    "id": "267911",
@@ -417,6 +489,30 @@
    "capacity": 385,
    "freeSeats": 15
   },
+  "299508": {
+   "id": "299508",
+   "film": "Duna: část třetí",
+   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+   "cinema": "Praha Flora, OC FLORA",
+   "cinemaId": "1052",
+   "datetime": "2026-12-20T00:01:00",
+   "auditorium": "IMAX VOLVO",
+   "attrs": [
+    "12-plus",
+    "2d",
+    "70-mm",
+    "action",
+    "adventure",
+    "drama",
+    "first-subbed-lang-cs",
+    "sci-fi",
+    "subbed"
+   ],
+   "booking": "https://tickets.cinemacity.cz/order/299508",
+   "soldOut": false,
+   "presentationCode": "299508",
+   "availabilityRatio": 1.0
+  },
   "267916": {
    "id": "267916",
    "film": "Duna: část třetí",
@@ -439,9 +535,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267916",
    "soldOut": false,
    "presentationCode": "267916",
-   "availabilityRatio": 0.0571,
+   "availabilityRatio": 0.0597,
    "capacity": 385,
-   "freeSeats": 22
+   "freeSeats": 23
   },
   "267922": {
    "id": "267922",
@@ -465,9 +561,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267922",
    "soldOut": false,
    "presentationCode": "267922",
-   "availabilityRatio": 0.0571,
+   "availabilityRatio": 0.0545,
    "capacity": 385,
-   "freeSeats": 22
+   "freeSeats": 21
   },
   "267926": {
    "id": "267926",
@@ -520,6 +616,30 @@
    "availabilityRatio": 0.0597,
    "capacity": 385,
    "freeSeats": 23
+  },
+  "299509": {
+   "id": "299509",
+   "film": "Duna: část třetí",
+   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
+   "cinema": "Praha Flora, OC FLORA",
+   "cinemaId": "1052",
+   "datetime": "2026-12-21T00:01:00",
+   "auditorium": "IMAX VOLVO",
+   "attrs": [
+    "12-plus",
+    "2d",
+    "70-mm",
+    "action",
+    "adventure",
+    "drama",
+    "first-subbed-lang-cs",
+    "sci-fi",
+    "subbed"
+   ],
+   "booking": "https://tickets.cinemacity.cz/order/299509",
+   "soldOut": false,
+   "presentationCode": "299509",
+   "availabilityRatio": 1.0
   },
   "291584": {
    "id": "291584",
@@ -699,9 +819,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291590",
    "soldOut": false,
    "presentationCode": "291590",
-   "availabilityRatio": 0.1792,
+   "availabilityRatio": 0.174,
    "capacity": 385,
-   "freeSeats": 69
+   "freeSeats": 67
   },
   "291591": {
    "id": "291591",
@@ -933,9 +1053,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299171",
    "soldOut": false,
    "presentationCode": "299171",
-   "availabilityRatio": 0.5169,
+   "availabilityRatio": 0.5091,
    "capacity": 385,
-   "freeSeats": 199
+   "freeSeats": 196
   },
   "299172": {
    "id": "299172",
@@ -959,9 +1079,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299172",
    "soldOut": false,
    "presentationCode": "299172",
-   "availabilityRatio": 0.5247,
+   "availabilityRatio": 0.5299,
    "capacity": 385,
-   "freeSeats": 202
+   "freeSeats": 204
   },
   "299173": {
    "id": "299173",
@@ -1193,9 +1313,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299181",
    "soldOut": false,
    "presentationCode": "299181",
-   "availabilityRatio": 0.5169,
+   "availabilityRatio": 0.5143,
    "capacity": 385,
-   "freeSeats": 199
+   "freeSeats": 198
   },
   "299182": {
    "id": "299182",
@@ -1245,9 +1365,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299183",
    "soldOut": false,
    "presentationCode": "299183",
-   "availabilityRatio": 0.3714,
+   "availabilityRatio": 0.361,
    "capacity": 385,
-   "freeSeats": 143
+   "freeSeats": 139
   },
   "299184": {
    "id": "299184",
@@ -1271,9 +1391,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299184",
    "soldOut": false,
    "presentationCode": "299184",
-   "availabilityRatio": 0.3584,
+   "availabilityRatio": 0.3532,
    "capacity": 385,
-   "freeSeats": 138
+   "freeSeats": 136
   },
   "299185": {
    "id": "299185",
@@ -1323,9 +1443,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299186",
    "soldOut": false,
    "presentationCode": "299186",
-   "availabilityRatio": 0.5429,
+   "availabilityRatio": 0.5377,
    "capacity": 385,
-   "freeSeats": 209
+   "freeSeats": 207
   },
   "299189": {
    "id": "299189",
@@ -1349,9 +1469,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299189",
    "soldOut": false,
    "presentationCode": "299189",
-   "availabilityRatio": 0.4416,
+   "availabilityRatio": 0.4364,
    "capacity": 385,
-   "freeSeats": 170
+   "freeSeats": 168
   },
   "299192": {
    "id": "299192",
@@ -1479,9 +1599,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299190",
    "soldOut": false,
    "presentationCode": "299190",
-   "availabilityRatio": 0.426,
+   "availabilityRatio": 0.4182,
    "capacity": 385,
-   "freeSeats": 164
+   "freeSeats": 161
   },
   "299193": {
    "id": "299193",
@@ -1531,9 +1651,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299196",
    "soldOut": false,
    "presentationCode": "299196",
-   "availabilityRatio": 0.3455,
+   "availabilityRatio": 0.3325,
    "capacity": 385,
-   "freeSeats": 133
+   "freeSeats": 128
   },
   "299199": {
    "id": "299199",
@@ -1583,9 +1703,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299188",
    "soldOut": false,
    "presentationCode": "299188",
-   "availabilityRatio": 0.5273,
+   "availabilityRatio": 0.5169,
    "capacity": 385,
-   "freeSeats": 203
+   "freeSeats": 199
   },
   "299191": {
    "id": "299191",
@@ -1635,9 +1755,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299194",
    "soldOut": false,
    "presentationCode": "299194",
-   "availabilityRatio": 0.3662,
+   "availabilityRatio": 0.3584,
    "capacity": 385,
-   "freeSeats": 141
+   "freeSeats": 138
   },
   "299197": {
    "id": "299197",
@@ -1661,9 +1781,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299197",
    "soldOut": false,
    "presentationCode": "299197",
-   "availabilityRatio": 0.3221,
+   "availabilityRatio": 0.3169,
    "capacity": 385,
-   "freeSeats": 124
+   "freeSeats": 122
   },
   "299200": {
    "id": "299200",
