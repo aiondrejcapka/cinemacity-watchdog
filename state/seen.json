@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-18T15:48:47",
+ "updated": "2026-12-18T16:41:26",
  "events": {
-  "267909": {
-   "id": "267909",
-   "film": "Duna: část třetí",
-   "filmLink": "https://www.cinemacity.cz/films/duna-cast-treti/8105s2r",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-18T17:20:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "12-plus",
-    "2d",
-    "70-mm",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "sci-fi",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/267909",
-   "soldOut": false,
-   "presentationCode": "267909",
-   "availabilityRatio": 0.0416,
-   "capacity": 385,
-   "freeSeats": 16
-  },
   "267910": {
    "id": "267910",
    "film": "Duna: část třetí",
@@ -49,9 +23,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267910",
    "soldOut": false,
    "presentationCode": "267910",
-   "availabilityRatio": 0.0338,
+   "availabilityRatio": 0.0468,
    "capacity": 385,
-   "freeSeats": 13
+   "freeSeats": 18
   },
   "299507": {
    "id": "299507",
@@ -75,9 +49,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299507",
    "soldOut": false,
    "presentationCode": "299507",
-   "availabilityRatio": 0.439,
+   "availabilityRatio": 0.4338,
    "capacity": 385,
-   "freeSeats": 169
+   "freeSeats": 167
   },
   "267911": {
    "id": "267911",
@@ -179,9 +153,9 @@
    "booking": "https://tickets.cinemacity.cz/order/267915",
    "soldOut": false,
    "presentationCode": "267915",
-   "availabilityRatio": 0.039,
+   "availabilityRatio": 0.0545,
    "capacity": 385,
-   "freeSeats": 15
+   "freeSeats": 21
   },
   "299508": {
    "id": "299508",
@@ -205,9 +179,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299508",
    "soldOut": false,
    "presentationCode": "299508",
-   "availabilityRatio": 0.4857,
+   "availabilityRatio": 0.4831,
    "capacity": 385,
-   "freeSeats": 187
+   "freeSeats": 186
   },
   "267916": {
    "id": "267916",
@@ -335,9 +309,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299509",
    "soldOut": false,
    "presentationCode": "299509",
-   "availabilityRatio": 0.5532,
+   "availabilityRatio": 0.5481,
    "capacity": 385,
-   "freeSeats": 213
+   "freeSeats": 211
   },
   "291584": {
    "id": "291584",
@@ -593,9 +567,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291593",
    "soldOut": false,
    "presentationCode": "291593",
-   "availabilityRatio": 0.187,
+   "availabilityRatio": 0.1844,
    "capacity": 385,
-   "freeSeats": 72
+   "freeSeats": 71
   },
   "291594": {
    "id": "291594",
@@ -619,9 +593,9 @@
    "booking": "https://tickets.cinemacity.cz/order/291594",
    "soldOut": false,
    "presentationCode": "291594",
-   "availabilityRatio": 0.2026,
+   "availabilityRatio": 0.2052,
    "capacity": 385,
-   "freeSeats": 78
+   "freeSeats": 79
   },
   "291595": {
    "id": "291595",
@@ -749,9 +723,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299171",
    "soldOut": false,
    "presentationCode": "299171",
-   "availabilityRatio": 0.387,
+   "availabilityRatio": 0.3818,
    "capacity": 385,
-   "freeSeats": 149
+   "freeSeats": 147
   },
   "299172": {
    "id": "299172",
@@ -1113,9 +1087,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299185",
    "soldOut": false,
    "presentationCode": "299185",
-   "availabilityRatio": 0.4208,
+   "availabilityRatio": 0.413,
    "capacity": 385,
-   "freeSeats": 162
+   "freeSeats": 159
   },
   "299186": {
    "id": "299186",
@@ -1217,9 +1191,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299195",
    "soldOut": false,
    "presentationCode": "299195",
-   "availabilityRatio": 0.2468,
+   "availabilityRatio": 0.2416,
    "capacity": 385,
-   "freeSeats": 95
+   "freeSeats": 93
   },
   "299198": {
    "id": "299198",
@@ -1295,9 +1269,9 @@
    "booking": "https://tickets.cinemacity.cz/order/299190",
    "soldOut": false,
    "presentationCode": "299190",
-   "availabilityRatio": 0.2987,
+   "availabilityRatio": 0.2935,
    "capacity": 385,
-   "freeSeats": 115
+   "freeSeats": 113
   },
   "299193": {
    "id": "299193",
